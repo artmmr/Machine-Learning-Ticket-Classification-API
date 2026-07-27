@@ -1,0 +1,11 @@
+id,title,description,department,category,priority,status
+1,Login problem,User cannot log into the internal dashboard,IT,IT,medium,open
+2,Pressure sensor issue,Pressure sensor gives unstable readings during operation,Engineering,Engineering,high,open
+3,Invoice mismatch,Invoice amount does not match purchase order,Finance,Finance,medium,open
+4,Computer running slowly,Employee laptop is very slow after update,IT,IT,low,closed
+5,Pump vibration,Pump shows abnormal vibration during night shift,Engineering,Engineering,high,open
+6,Vacation request issue,Employee cannot submit vacation request in HR system,HR,HR,low,open
+7,Database connection failed,Application cannot connect to production database,IT,IT,high,open
+8,Maintenance required,Machine requires scheduled maintenance check,Maintenance,Maintenance,medium,open
+9,Salary document missing,Employee cannot find salary document in portal,HR,HR,medium,closed
+10,Temperature alarm,Reactor temperature exceeded normal threshold,Engineering,Engineering,high,open

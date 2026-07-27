@@ -1,0 +1,41 @@
+title,description,category,priority,text
+Login problem,User cannot log into the internal dashboard,IT,medium,login problem user cannot log into the internal dashboard
+Password reset failed,Employee cannot reset password using the portal,IT,medium,password reset failed employee cannot reset password using the portal
+Database connection failed,Application cannot connect to production database,IT,high,database connection failed application cannot connect to production database
+Computer running slowly,Employee laptop is very slow after update,IT,low,computer running slowly employee laptop is very slow after update
+VPN not working,User cannot connect to company VPN from home,IT,high,vpn not working user cannot connect to company vpn from home
+Email delivery issue,Outgoing emails are stuck and not delivered,IT,medium,email delivery issue outgoing emails are stuck and not delivered
+Software installation failed,Required software package cannot be installed on workstation,IT,medium,software installation failed required software package cannot be installed on workstation
+Server error,Internal server returns error 500 during login,IT,high,server error internal server returns error 500 during login
+Pressure sensor issue,Pressure sensor gives unstable readings during operation,Engineering,high,pressure sensor issue pressure sensor gives unstable readings during operation
+Pump vibration,Pump shows abnormal vibration during night shift,Engineering,high,pump vibration pump shows abnormal vibration during night shift
+Temperature alarm,Reactor temperature exceeded normal threshold,Engineering,high,temperature alarm reactor temperature exceeded normal threshold
+Valve calibration needed,Control valve requires calibration after maintenance,Engineering,medium,valve calibration needed control valve requires calibration after maintenance
+Flow meter inaccurate,Flow meter reports inconsistent flow values,Engineering,high,flow meter inaccurate flow meter reports inconsistent flow values
+Pipeline inspection,Pipeline section requires technical inspection,Engineering,medium,pipeline inspection pipeline section requires technical inspection
+Motor overheating,Electric motor temperature is above acceptable limit,Engineering,high,motor overheating electric motor temperature is above acceptable limit
+Sensor replacement,Level sensor needs replacement due to incorrect readings,Engineering,medium,sensor replacement level sensor needs replacement due to incorrect readings
+Invoice mismatch,Invoice amount does not match purchase order,Finance,medium,invoice mismatch invoice amount does not match purchase order
+Payment delay,Supplier payment has not been processed on time,Finance,high,payment delay supplier payment has not been processed on time
+Budget report error,Monthly budget report contains incorrect totals,Finance,medium,budget report error monthly budget report contains incorrect totals
+Tax document missing,Required tax document is missing from financial records,Finance,high,tax document missing required tax document is missing from financial records
+Expense approval issue,Employee expense approval is blocked in the system,Finance,medium,expense approval issue employee expense approval is blocked in the system
+Purchase order correction,Purchase order must be corrected before invoice approval,Finance,medium,purchase order correction purchase order must be corrected before invoice approval
+Wrong cost center,Cost was assigned to the wrong cost center,Finance,low,wrong cost center cost was assigned to the wrong cost center
+Accounting export failed,Accounting data export failed during month-end closing,Finance,high,accounting export failed accounting data export failed during month-end closing
+Vacation request issue,Employee cannot submit vacation request in HR system,HR,low,vacation request issue employee cannot submit vacation request in hr system
+Salary document missing,Employee cannot find salary document in portal,HR,medium,salary document missing employee cannot find salary document in portal
+Onboarding access,New employee needs access to onboarding documents,HR,medium,onboarding access new employee needs access to onboarding documents
+Contract update,Employment contract needs to be updated,HR,medium,contract update employment contract needs to be updated
+Training registration,Employee cannot register for internal training,HR,low,training registration employee cannot register for internal training
+Sick leave document,Sick leave document needs HR review,HR,medium,sick leave document sick leave document needs hr review
+Employee record correction,Employee personal data needs correction in HR system,HR,medium,employee record correction employee personal data needs correction in hr system
+Recruitment approval,New job opening requires HR approval,HR,high,recruitment approval new job opening requires hr approval
+Maintenance required,Machine requires scheduled maintenance check,Maintenance,medium,maintenance required machine requires scheduled maintenance check
+Filter replacement,Air filter needs replacement in production area,Maintenance,medium,filter replacement air filter needs replacement in production area
+Broken light,Light fixture is broken in office corridor,Maintenance,low,broken light light fixture is broken in office corridor
+Cooling system check,Cooling system requires inspection after alarm,Maintenance,high,cooling system check cooling system requires inspection after alarm
+Door repair,Security door does not close properly,Maintenance,medium,door repair security door does not close properly
+Machine lubrication,Machine parts require lubrication according to schedule,Maintenance,low,machine lubrication machine parts require lubrication according to schedule
+Safety inspection,Workplace safety inspection needs to be performed,Maintenance,high,safety inspection workplace safety inspection needs to be performed
+Heating problem,Heating system is not working in meeting room,Maintenance,medium,heating problem heating system is not working in meeting room
