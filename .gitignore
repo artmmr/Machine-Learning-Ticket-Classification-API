@@ -1,6 +1,12 @@
-venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
 .env
+.vscode/
+.idea/
 .DS_Store
-data/processed_tickets.csv

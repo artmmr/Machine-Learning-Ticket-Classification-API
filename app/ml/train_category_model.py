@@ -83,23 +83,25 @@ def create_training_data() -> pd.DataFrame:
 
 
 def train_model(df: pd.DataFrame) -> Pipeline:
-    """ Train a text classifier model """
+    """Train a text classifier model on the synthetic dataset."""
 
-    X = df['text']
-    y = df['category']
+    X = df["text"]
+    y = df["category"]
 
+    # The dataset is intentionally small and synthetic, so the holdout split is
+    # illustrative rather than a reliable production-quality validation.
     X_train, X_test, y_train, y_test = train_test_split(
-        X, 
+        X,
         y,
         test_size=0.25,
         random_state=42,
-        stratify=y
+        stratify=y,
     )
 
     model = Pipeline(
         steps=[
-            ('tfidf', TfidfVectorizer()),
-            ('classifier', LogisticRegression(max_iter=1000))
+            ("tfidf", TfidfVectorizer()),
+            ("classifier", LogisticRegression(max_iter=1000, random_state=42)),
         ]
     )
 
@@ -107,13 +109,11 @@ def train_model(df: pd.DataFrame) -> Pipeline:
 
     y_pred = model.predict(X_test)
 
-    print("Accuracy:")
-    print(accuracy_score(y_test, y_pred))
-
-    print('Classification report:')
+    print("Illustrative evaluation metrics:")
+    print(f"Accuracy: {accuracy_score(y_test, y_pred):.3f}")
+    print("Classification report:")
     print(classification_report(y_test, y_pred))
-
-    print("Confusion_matrix:")
+    print("Confusion matrix:")
     print(confusion_matrix(y_test, y_pred))
 
     return model
